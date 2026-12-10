@@ -3,7 +3,7 @@
  "package": "geonamescache",
  "version": "1.0.0",
  "title": "مكتبة geonamescache للغة APL",
- "description": "مكتبة geonamescache للغة APL. كلمات عربية للغة APL تلف حزمة geonamescache.",
+ "description": "بيانات جغرافية جاهزة للقارات والمدن بأسماء عربية: الولايات والمقاطعات الأمريكية وحدودها.",
  "entry": "geonamescache_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
